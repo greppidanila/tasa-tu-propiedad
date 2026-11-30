@@ -860,6 +860,18 @@ hr{
     const text = 'Hola Danila! Quiero una tasación real en CABA. Te paso dirección, tipo de propiedad, m² y situación actual.';
     btn.href = `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
   })();
+
+  // Medición: de dónde viene la visita (?r=ig-dm, ?r=tt-dm…) y aviso a Make al tocar WhatsApp, igual que las fichas
+  (function () {
+    var HOOK = 'https://hook.us2.make.com/k8jy5ahznmohu4esvydzgv2ys86d5uyl', PROP = 'tasacion';
+    var q = new URLSearchParams(location.search), ref = document.referrer || '';
+    var origen = (q.get('r') || q.get('utm_source') || (/instagram/i.test(ref) ? 'instagram' : /tiktok/i.test(ref) ? 'tiktok' : /danilarealestate/i.test(ref) ? 'web' : ref ? 'otro' : 'directo')).slice(0, 40);
+    var btn = document.getElementById('wppFloat');
+    if (btn) btn.addEventListener('click', function () {
+      var u = HOOK + '?p=' + PROP + '&o=' + encodeURIComponent(origen + '|flotante') + '&g=' + encodeURIComponent(location.pathname);
+      try { if (!(navigator.sendBeacon && navigator.sendBeacon(u))) fetch(u, { method: 'POST', mode: 'no-cors', keepalive: true }); } catch (e) {}
+    });
+  })();
 </script>
 
 </body>
