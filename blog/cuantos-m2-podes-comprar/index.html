@@ -115,8 +115,8 @@ footer{padding:8px;margin-top:56px}
 .br:focus-visible{stroke:#C8106A;stroke-width:3}
 .br.sel{fill:#161415;stroke:#C8106A;stroke-width:3}
 .br.nd{fill:#EFEDE6;stroke:rgba(22,20,21,.3);stroke-dasharray:4 3;cursor:not-allowed}
-.lb{pointer-events:none;font-family:var(--sans);font-weight:500;fill:#161415;letter-spacing:-.02em}
-.lb.sel{fill:#fff}
+.lb{pointer-events:none;font-family:var(--sans);font-weight:500;fill:#161415;letter-spacing:-.02em;paint-order:stroke;stroke:rgba(255,252,247,.75);stroke-width:1.6px;stroke-linejoin:round}
+.lb.sel{fill:#fff;stroke:#161415}
 .tip-f{position:absolute;z-index:5;background:var(--dark);color:#fff;font-size:13px;font-weight:500;padding:6px 10px;border-radius:8px;pointer-events:none;opacity:0;transition:opacity .12s;white-space:nowrap}
 .tip-f.on{opacity:1}
 
@@ -442,10 +442,15 @@ MP.forEach(function(o){
   var t=document.createElementNS(NS,'text');t.setAttribute('x',o[2]);t.setAttribute('text-anchor','middle');t.setAttribute('class','lb');gl.appendChild(t);lblEl[n]=t;
 });
 function layout(){
-  var sc=svg.getBoundingClientRect().width/960,fs=9.5/sc;
-  MP.forEach(function(o){var t=lblEl[o[0]],w=o[4]*2*1.25,full=o[0],sh=SHORT[o[0]]||o[0],txt=null;
-    if(full.length*.52*fs<=w)txt=full;else if(sh.length*.52*fs<=w)txt=sh;
-    if(txt){t.textContent=txt;t.setAttribute('font-size',fs);t.setAttribute('y',o[3]+fs*.35);t.style.display=''}else t.style.display='none'});
+  var sc=svg.getBoundingClientRect().width/960;
+  MP.forEach(function(o){
+    var t=lblEl[o[0]],pe=pathEl[o[0]],top=pe.classList.contains('b4'),nd=pe.classList.contains('nd');
+    var full=o[0],sh=SHORT[o[0]]||o[0],w=o[4]*2*1.1,cw=top?.6:.55;
+    var txt=full,fs=Math.min(8/sc,w/(full.length*cw));
+    if(fs<5.2/sc&&sh.length<full.length){txt=sh;fs=Math.min(8/sc,w/(sh.length*cw))}
+    fs=Math.max(fs,5.2/sc);
+    t.textContent=txt;t.setAttribute('font-size',fs);t.setAttribute('y',o[3]+fs*.35);
+    t.style.fontWeight=top?'700':'500';t.style.opacity=nd?'.55':'1';t.style.display=''});
 }
 function centerSel(){var o=mpo[cur];if(!o)return;wrap.scrollLeft=o[2]/960*svg.clientWidth-wrap.clientWidth/2;wrap.scrollTop=o[3]/1048*svg.clientHeight-wrap.clientHeight/2}
 function setZoom(z){zoom=Math.max(1,Math.min(4,z));svg.style.width=(zoom*100)+'%';layout();if(zoom>1)centerSel();else{wrap.scrollLeft=0;wrap.scrollTop=0}}
