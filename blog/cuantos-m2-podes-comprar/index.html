@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>¿Cuántos m² podés comprar en cada barrio de CABA? Calculadora | Danila Greppi</title>
+<meta name="description" content="Elegí un barrio de CABA, poné tu presupuesto en dólares y mirá cuántos m² representa. Valores de publicación de lo reservado, por barrio. Fuente: deinmobiliarios.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://danilarealestate.com.ar/blog/cuantos-m2-podes-comprar/">
+<meta name="theme-color" content="#FFFCF7">
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="Danila Greppi | Estrategia Inmobiliaria CABA">
+<meta property="og:type" content="article">
+<meta property="og:title" content="¿Cuántos m² podés comprar en cada barrio de CABA?">
+<meta property="og:description" content="Elegí barrio, poné tu presupuesto y mirá cuántos metros cuadrados representa. Calculadora interactiva por barrio.">
+<meta property="og:image" content="https://danilarealestate.com.ar/DanilaGreppi93.JPG">
+<meta property="og:url" content="https://danilarealestate.com.ar/blog/cuantos-m2-podes-comprar/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://danilarealestate.com.ar/blog/cuantos-m2-podes-comprar/#article","headline":"¿Cuántos m² podés comprar en cada barrio de CABA?","inLanguage":"es-AR","author":{"@type":"Person","name":"Danila Greppi","url":"https://danilarealestate.com.ar/"},"dateModified":"2026-12-23","mainEntityOfPage":"https://danilarealestate.com.ar/blog/cuantos-m2-podes-comprar/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://danilarealestate.com.ar/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://danilarealestate.com.ar/blog/"},{"@type":"ListItem","position":3,"name":"¿Cuántos m² podés comprar?","item":"https://danilarealestate.com.ar/blog/cuantos-m2-podes-comprar/"}]}]}</script>
+<!-- Google tag (misma etiqueta que la home) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-11191760775"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','AW-11191760775');
+</script>
+<style>
+@font-face{font-family:"Stack Sans Headline";font-weight:400;font-display:swap;src:url(fonts/stack-sans-headline-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Stack Sans Headline";font-weight:500;font-display:swap;src:url(fonts/stack-sans-headline-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Stack Sans Headline";font-weight:600;font-display:swap;src:url(fonts/stack-sans-headline-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Serif";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Serif";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-400-italic.woff2) format("woff2")}
+
+:root{
+  --bg:#FFFCF7;--ink:#161415;--ink70:rgba(22,20,21,.68);--ink20:rgba(22,20,21,.18);--ink10:rgba(22,20,21,.09);
+  --sage:#D4DDD5;--olive:#E1DEB7;--accent:#C8106A;--accent-d:#A50B57;--orange:#FF8017;--dark:#161415;
+  --sans:"Stack Sans Headline","Inter Tight",Arial,sans-serif;--serif:"Instrument Serif",Georgia,serif;
+  --ease:cubic-bezier(.22,.61,.36,1);--pad:16px;--r:16px;--nav:60px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;letter-spacing:-.01em;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font:inherit;color:inherit}
+.container{max-width:1080px;margin:0 auto;padding:0 var(--pad)}
+.serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
+h1,h2,h3{font-weight:400}
+svg{display:block}
+
+/* ---------- Botones (igual que la home) ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:14px 26px;font-weight:500;font-size:16px;letter-spacing:-.02em;transition:transform .4s var(--ease),background .4s var(--ease),color .4s,box-shadow .4s;position:relative;white-space:nowrap;border:0;cursor:pointer;line-height:1}
+.btn svg{width:16px;height:16px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn.red{background:var(--accent);color:#fff}
+.btn.red:hover{background:var(--accent-d);box-shadow:0 12px 30px -10px rgba(200,16,106,.55)}
+.btn.white{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink10)}
+.btn.dark{background:var(--dark);color:#fff}
+.btn.ghost{background:rgba(255,255,255,.14);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.35)}
+.btn.sm{padding:10px 18px;font-size:14px}
+
+/* ---------- Header ---------- */
+.nav{position:fixed;inset:0 0 auto 0;z-index:60;height:var(--nav);background:rgba(255,252,247,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--ink10)}
+.nav .container{height:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1440px}
+.logo{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:500;letter-spacing:-.03em;line-height:1}
+.logo svg{width:28px;height:28px;flex:none}
+.logo .lm{fill:currentColor}.logo .ld{stroke:var(--bg)}
+.logo small{display:block;font-size:9px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;opacity:.7;margin-top:4px}
+.nav-r{display:flex;align-items:center;gap:8px}
+.nav-back{display:none;font-size:15px;padding:8px 14px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--ink10)}
+
+/* ---------- Footer (igual que la home) ---------- */
+footer{padding:8px;margin-top:56px}
+.foot-card{background:var(--dark);color:#fff;border-radius:16px;overflow:hidden;padding:64px 0 0}
+.foot-cta{text-align:center;padding:0 var(--pad) 60px;border-bottom:1px solid rgba(255,255,255,.1)}
+.foot-cta h2{font-size:38px;letter-spacing:-.04em;margin-bottom:14px}
+.foot-cta h2 .serif{color:rgba(255,255,255,.75)}
+.foot-cta p{color:rgba(255,255,255,.65);max-width:520px;margin:0 auto 24px}
+.foot-cta .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.foot{display:grid;grid-template-columns:1fr 1fr;gap:36px 20px;padding-top:50px}
+.foot>div:first-child,.foot>div:last-child{grid-column:1/-1}
+.foot .about{color:rgba(255,255,255,.6);max-width:360px;margin-top:20px;font-size:15px}
+.foot .social{display:flex;gap:10px;margin-top:22px}
+.foot .social a{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.08);display:grid;place-items:center}
+.foot .social svg{width:17px;height:17px}
+.foot h5{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.5);font-weight:500;margin-bottom:14px}
+.foot .links a{display:block;font-size:16px;margin-bottom:10px;color:rgba(255,255,255,.85)}
+.foot .mg{margin-top:18px;display:flex;gap:12px;align-items:center;font-size:13px;color:rgba(255,255,255,.6)}
+.foot .mg .b{background:#fff;border-radius:6px;padding:6px 8px;flex:none}
+.foot .mg img{height:34px}
+.wordmark{font-size:17.2vw;line-height:.78;letter-spacing:-.06em;white-space:nowrap;margin-top:60px;padding:0 var(--pad);color:#fff;font-weight:500;transform:translateY(12%);max-width:100%;overflow:hidden}
+.wordmark .serif{color:var(--accent)}
+.foot-bot{display:flex;flex-direction:column;gap:6px;padding:22px var(--pad);font-size:13px;color:rgba(255,255,255,.55);border-top:1px solid rgba(255,255,255,.1);position:relative;background:var(--dark)}
+
+.wa{position:fixed;right:16px;bottom:16px;z-index:55;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.6);transition:transform .4s var(--ease)}
+.wa:hover{transform:scale(1.08)}.wa svg{width:28px;height:28px;color:#fff}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+
+/* ---------- Página m² por barrio ---------- */
+.mapbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--dark);color:#fff;border-radius:999px;padding:8px 14px;font-size:14.5px;font-weight:500;min-height:38px}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:#F18AB8}
+.zoom{display:flex;gap:6px}
+.zoom button{width:38px;height:38px;border-radius:50%;border:0;background:var(--bg);box-shadow:inset 0 0 0 1.5px var(--ink20);font-size:22px;line-height:1;cursor:pointer}
+.zoom button:hover{background:var(--olive)}
+.mapwrap{overflow:auto;max-height:600px;border-radius:14px;background:var(--bg);-webkit-overflow-scrolling:touch}
+#svg{display:block;width:100%;height:auto}
+#svg .rio{font-family:var(--serif);font-style:italic;font-size:19px;fill:rgba(22,20,21,.55)}
+.br{stroke:#FFFCF7;stroke-width:1.4;cursor:pointer;transition:fill .2s;outline:none}
+.br.b1{fill:#FBEFF4}.br.b2{fill:#F4DCE8}.br.b3{fill:#EBB8D0}.br.b4{fill:#DD86B1}
+.br:hover{stroke:#161415;stroke-width:1.6}
+.br:focus-visible{stroke:#C8106A;stroke-width:3}
+.br.sel{fill:#161415;stroke:#C8106A;stroke-width:3}
+.br.nd{fill:#EFEDE6;stroke:rgba(22,20,21,.3);stroke-dasharray:4 3;cursor:not-allowed}
+.lb{pointer-events:none;font-family:var(--sans);font-weight:500;fill:#161415;letter-spacing:-.02em}
+.lb.sel{fill:#fff}
+.tip-f{position:absolute;z-index:5;background:var(--dark);color:#fff;font-size:13px;font-weight:500;padding:6px 10px;border-radius:8px;pointer-events:none;opacity:0;transition:opacity .12s;white-space:nowrap}
+.tip-f.on{opacity:1}
+
+.nav-back{display:none;font-size:15px;padding:8px 14px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--ink10)}
+.hero{padding:calc(var(--nav) + 28px) 0 8px}
+.crumb{font-size:13px;color:var(--ink70);margin-bottom:18px}
+.crumb a{text-decoration:underline;text-underline-offset:3px}
+.kicker{display:inline-flex;align-items:center;gap:8px;background:var(--olive);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:500;margin-bottom:18px}
+.kicker i{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+h1{font-size:42px;line-height:1.02;letter-spacing:-.045em;margin-bottom:16px}
+h1 .serif{color:var(--accent)}
+.sub{font-size:17px;color:var(--ink70);max-width:560px}
+.tool{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:26px}
+.tool>*{min-width:0}
+.ctl{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;min-width:0}
+.card{background:#fff;border-radius:20px;box-shadow:inset 0 0 0 1px var(--ink10);padding:20px}
+.lbl{display:block;font-size:13px;font-weight:500;letter-spacing:.02em;margin-bottom:8px}
+.money{display:flex;align-items:center;gap:10px;background:var(--bg);border-radius:14px;box-shadow:inset 0 0 0 1.5px var(--ink20);padding:0 16px;transition:box-shadow .25s}
+.money:focus-within{box-shadow:inset 0 0 0 2px var(--accent)}
+.money span{font-size:22px;font-weight:500;color:var(--ink70)}
+.money input{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:30px;font-weight:500;letter-spacing:-.03em;padding:12px 0;outline:none;color:var(--ink)}
+input[type=range]{width:100%;margin:18px 0 6px;accent-color:var(--accent);height:28px;cursor:pointer}
+.rng{display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink70)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chip{border:0;cursor:pointer;background:var(--bg);box-shadow:inset 0 0 0 1px var(--ink20);border-radius:999px;padding:8px 14px;font-size:14px;font-weight:500}
+.chip:hover{background:var(--olive)}
+.sel{width:100%;appearance:none;-webkit-appearance:none;font:inherit;font-size:17px;font-weight:500;background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='m1 1 6 6 6-6' fill='none' stroke='%23161415' stroke-width='1.8'/%3E%3C/svg%3E") no-repeat right 16px center;border:0;border-radius:14px;box-shadow:inset 0 0 0 1.5px var(--ink20);padding:15px 44px 15px 16px;color:var(--ink);cursor:pointer}
+.sel:focus-visible,.chip:focus-visible,.tile:focus-visible,.rk:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.res{background:var(--dark);color:#fff;border-radius:20px;padding:24px 20px}
+.res .k{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.res .big{font-size:74px;line-height:1;letter-spacing:-.05em;margin:8px 0 2px;font-weight:400;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.res,.card{min-width:0}
+.res .big small{font-size:28px;color:rgba(255,255,255,.7)}
+.res .big .ap{font-family:var(--serif);font-style:italic;font-size:44px;color:#F18AB8}
+.res p{color:rgba(255,255,255,.88);font-size:16px;margin-top:12px}
+.res p b{font-weight:600;color:#fff}
+.formula{margin-top:16px;background:rgba(255,255,255,.08);border-radius:14px;padding:12px 14px;font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.9)}
+.formula code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#F9D0E2}
+.delta{display:inline-block;margin-top:14px;border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:500;background:rgba(255,255,255,.12)}
+.mapcard{position:relative}
+.mapcard h2{font-size:22px;letter-spacing:-.03em;margin-bottom:4px}
+.mapcard .hint{font-size:14px;color:var(--ink70);margin-bottom:14px}
+.map{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}
+.tile{aspect-ratio:1/1.08;border:0;border-radius:9px;display:grid;place-items:center;text-align:center;font:inherit;font-size:8.6px;line-height:1.1;font-weight:500;letter-spacing:-.03em;padding:1px;cursor:pointer;color:var(--ink);transition:transform .2s var(--ease),background .2s;overflow:hidden;hyphens:manual;word-break:normal;overflow-wrap:normal}
+.tile:hover{transform:scale(1.07);z-index:2}
+.tile[aria-pressed=true]{background:var(--dark)!important;color:#fff;box-shadow:0 0 0 3px var(--accent);transform:scale(1.08);z-index:3}
+.tile.nd{background:transparent;box-shadow:inset 0 0 0 1.5px var(--ink20);color:var(--ink70);cursor:default;font-size:8.4px}
+.tile.nd:hover{transform:none}
+.b1{background:#FBEFF4}.b2{background:#F4DCE8}.b3{background:#EBB8D0}.b4{background:#DD86B1}
+.sp{pointer-events:none}
+.mapnote{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:12px;font-size:13px;color:var(--ink70)}
+.legend{display:flex;align-items:center;gap:6px}
+.legend i{width:18px;height:12px;border-radius:4px;display:block;box-shadow:inset 0 0 0 1px var(--ink10)}
+.river{position:absolute;top:18px;right:20px;font-family:var(--serif);font-style:italic;font-size:15px;color:var(--ink70)}
+.sec{padding-top:46px}
+.sec h2{font-size:32px;letter-spacing:-.04em;line-height:1.05;margin-bottom:8px}
+.sec h2 .serif{color:var(--accent)}
+.sec>.container>p.lead,.sec p.lead{color:var(--ink70);margin-bottom:16px;max-width:600px}
+.cmp{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:112px 1fr auto;align-items:center;gap:10px;font-size:14.5px}
+.row .nm{font-weight:500;line-height:1.15}
+.row .nm small{display:block;font-weight:400;color:var(--ink70);font-size:12px}
+.track{height:18px;background:var(--ink10);border-radius:999px;overflow:hidden}
+.bar{height:100%;border-radius:999px;background:var(--sage);transition:width .6s var(--ease)}
+.row.sel-r .bar{background:var(--accent)}
+.row.avg .bar{background:var(--ink)}
+.row .v{font-weight:600;min-width:62px;text-align:right;font-variant-numeric:tabular-nums}
+.sep{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink70);margin:10px 0 0}
+details.rk-wrap{margin-top:14px}
+details.rk-wrap summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-weight:500;padding:14px 18px;background:#fff;border-radius:16px;box-shadow:inset 0 0 0 1px var(--ink10)}
+details.rk-wrap summary::-webkit-details-marker{display:none}
+details.rk-wrap summary::after{content:"+";font-size:22px;color:var(--accent);transition:transform .3s}
+details.rk-wrap[open] summary::after{transform:rotate(45deg)}
+.rklist{display:grid;gap:6px;margin-top:10px}
+.rk{display:grid;grid-template-columns:26px 1fr 54px 64px;align-items:center;gap:8px;width:100%;text-align:left;border:0;background:#fff;border-radius:12px;padding:9px 12px;box-shadow:inset 0 0 0 1px var(--ink10);cursor:pointer;font-size:14px}
+.rk .n{color:var(--ink70);font-size:12.5px}
+.rk .t{height:10px;background:var(--ink10);border-radius:999px;overflow:hidden;grid-column:1/-1;grid-row:2}
+.rk .t i{display:block;height:100%;background:var(--sage);border-radius:999px}
+.rk[aria-current=true]{box-shadow:inset 0 0 0 2px var(--accent)}
+.rk[aria-current=true] .t i{background:var(--accent)}
+.rk .p{font-size:12.5px;color:var(--ink70);text-align:right}
+.rk .m{font-weight:600;text-align:right}
+.tip{background:var(--olive);border-radius:20px;padding:18px 20px;margin-top:16px;font-size:15px;line-height:1.5}
+.tip.pink{background:#F4DCE8}
+.tip b{font-weight:600}
+.src{font-size:13.5px;color:var(--ink70);line-height:1.55}
+.src b{color:var(--ink)}
+.cta-inline{margin-top:28px;background:var(--dark);color:#fff;border-radius:20px;padding:26px 22px;display:flex;flex-direction:column;gap:16px}
+.cta-inline h2{font-size:28px;letter-spacing:-.04em;line-height:1.05}
+.cta-inline h2 .serif{color:#F18AB8}
+.cta-inline p{color:rgba(255,255,255,.7)}
+.cta-inline .acts{display:flex;gap:10px;flex-wrap:wrap}
+.nxt{display:grid;gap:10px;margin-top:14px}
+.nxt a{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:16px;box-shadow:inset 0 0 0 1px var(--ink10);padding:16px 18px;font-weight:500}
+.nxt a svg{width:16px;height:16px;color:var(--accent)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (min-width:700px){
+  :root{--pad:32px;--nav:68px}
+  .nav-back{display:block}
+  h1{font-size:72px}
+  .sub{font-size:20px}
+  .tool{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:18px;align-items:start}
+  .tile{font-size:11.5px}
+  .tile.nd{font-size:10px}
+  .card{padding:26px}
+  .res .big{font-size:96px}
+  .sec{padding-top:70px}
+  .sec h2{font-size:44px}
+  .row{grid-template-columns:150px 1fr auto}
+  .cta-inline{flex-direction:row;align-items:center;justify-content:space-between;padding:34px 38px}
+  .nxt{grid-template-columns:repeat(2,1fr)}
+  .rk{grid-template-columns:30px 190px 1fr 70px 80px}
+  .rk .t{grid-column:auto;grid-row:auto}
+  .foot-card{padding-top:90px}
+  .foot-cta{padding-bottom:90px}.foot-cta h2{font-size:64px}
+  .foot{grid-template-columns:1.6fr .7fr .7fr .8fr;padding-top:70px}
+  .foot>div:first-child,.foot>div:last-child{grid-column:auto}
+  .foot-bot{flex-direction:row;justify-content:space-between}
+  .wa{right:22px;bottom:22px}
+}
+
+</style>
+</head>
+<body>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arr" viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="dl" viewBox="0 0 16 16"><path d="M8 2v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3Z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="ok" viewBox="0 0 16 16"><path d="m3 8.5 3.2 3.2L13 4.8"/></symbol>
+</svg>
+
+
+<header class="nav">
+  <div class="container">
+    <a href="/" class="logo" aria-label="Danila Greppi, inicio">
+      <svg viewBox="0 0 30 30"><path class="lm" d="M3 13 15 3l12 10v14H3V13Z"/><path class="ld" d="M11 27v-9h5.5a4.5 4.5 0 0 1 0 9" fill="none" stroke-width="2.2"/></svg>
+      <div>Danila Greppi<small>Real Estate · CABA</small></div>
+    </a>
+    <div class="nav-r">
+      <a class="nav-back" href="/blog/">← Volver al blog</a>
+      <a class="btn red sm" href="/#contacto">Pedí tu tasación</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="container">
+    <p class="crumb"><a href="/">Inicio</a> › <a href="/blog/">Blog</a> › m² por barrio</p>
+    <span class="kicker"><i></i>Calculadora · 46 barrios de CABA</span>
+    <h1>¿Cuántos m² podés comprar <span class="serif">con tu presupuesto?</span></h1>
+    <p class="sub">Elegí un barrio, poné cuántos dólares tenés y mirá cuántos metros cuadrados representan, según los valores de publicación de lo reservado en cada zona.</p>
+
+    <div class="tool">
+      <div class="ctl">
+        <div class="card">
+          <label class="lbl" for="monto">Tu presupuesto en USD</label>
+          <div class="money"><span aria-hidden="true">USD</span><input id="monto" type="text" inputmode="numeric" autocomplete="off" value="100.000" aria-describedby="rngtxt"></div>
+          <input id="slider" type="range" min="20000" max="500000" step="5000" value="100000" aria-label="Presupuesto en dólares, deslizá para cambiar">
+          <div class="rng" id="rngtxt"><span>USD 20.000</span><span>USD 500.000</span></div>
+          <div class="chips" role="group" aria-label="Montos rápidos">
+            <button class="chip" data-m="80000">80.000</button><button class="chip" data-m="100000">100.000</button><button class="chip" data-m="150000">150.000</button><button class="chip" data-m="200000">200.000</button><button class="chip" data-m="300000">300.000</button>
+          </div>
+        </div>
+        <div class="card">
+          <label class="lbl" for="barrio">Barrio</label>
+          <select id="barrio" class="sel"></select>
+        </div>
+        <div class="res" aria-live="polite" aria-atomic="true">
+          <div class="k" id="rk">Podrías comprar aproximadamente</div>
+          <div class="big"><span class="ap">≈</span><span id="m2">41</span><small>m²</small></div>
+          <p id="frase"></p>
+          <div class="formula"><b>La cuenta:</b> presupuesto ÷ valor por m²<br><code id="cuenta"></code></div>
+          <span class="delta" id="delta"></span>
+        </div>
+      </div>
+
+      <div class="card mapcard">
+                <h2>Tocá un barrio</h2>
+        <p class="hint">Mapa simplificado de los barrios de CABA. Más oscuro = más caro el m².</p>
+        <div class="mapbar"><span class="pill" id="pill"></span><div class="zoom"><button type="button" id="zm" aria-label="Alejar el mapa">−</button><button type="button" id="zp" aria-label="Acercar el mapa">+</button></div></div>
+        <div class="mapwrap" id="mapwrap"><svg id="svg" viewBox="0 0 960 1048" role="group" aria-label="Mapa de los barrios de CABA. Tocá un barrio para elegirlo."><text x="950" y="52" text-anchor="end" class="rio">Río de la Plata →</text><g id="gb"></g><g id="gl"></g></svg></div>
+        <div class="tip-f" id="tipf" role="presentation"></div>
+        <div class="mapnote">
+          <div class="legend" aria-hidden="true"><span>Más barato</span><i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i><span>Más caro</span></div>
+          <span>Línea punteada: sin dato</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tip" style="margin-top:18px"><b>Ojo con cómo leerlo:</b> es una cuenta de referencia. No incluye gastos de la compra (sellos, escribanía, honorarios), ni el estado de la propiedad, ni la negociación, ni otras condiciones de una operación real. Y un barrio no tiene un solo precio: cambia por calle, edad, estado y ambientes.</div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="h-cmp">
+  <div class="container">
+    <h2 id="h-cmp">Con ese presupuesto, <span class="serif">¿dónde rinde más?</span></h2>
+    <p class="lead" id="cmp-lead"></p>
+    <div class="card"><div class="cmp" id="cmp"></div></div>
+
+    <details class="rk-wrap">
+      <summary>Ver los 46 barrios, ordenados por m² que comprás</summary>
+      <div class="rklist" id="rklist"></div>
+    </details>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="container">
+    <div class="tip pink src">
+      <b>Fuente y qué significan estos valores.</b><br>
+      Datos de <b>deinmobiliarios</b>, publicación «El m² barrio por barrio» (10 de diciembre). Los valores son USD por m² y corresponden al <b>valor de publicación de lo reservado</b>: lo que figuraba publicado en las propiedades que se reservaron. <b>No son precios de cierre ni de escrituración.</b> El promedio de CABA que informa la fuente es USD 2.167/m². Puerto Madero y Villa Soldati no tienen valor porque la fuente los marca como «sin movimiento suficiente». Danila Greppi solo reordenó los datos para esta calculadora.
+    </div>
+
+    <div class="cta-inline">
+      <div>
+        <h2>¿Tenés que vender para comprar? <span class="serif">Empecemos por tu tasación.</span></h2>
+        <p style="margin-top:10px">Te digo cuánto vale tu propiedad hoy, con operaciones reales de tu zona.</p>
+      </div>
+      <div class="acts">
+        <a class="btn red" href="/#contacto"><svg><use href="#arr"/></svg>Quiero mi tasación</a>
+        <a class="btn ghost" href="https://wa.me/5491170615041?text=Hola%20Danila%2C%20vi%20el%20m2%20por%20barrio%20y%20quiero%20que%20me%20tasen%20mi%20propiedad" onclick="return gtag_report_conversion(this.href)"><svg><use href="#wa"/></svg>WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="nxt">
+      <a href="/guia-comprar/">Guía gratis para comprar bien en CABA <svg><use href="#arr"/></svg></a>
+      <a href="/blog/">Más notas en el blog <svg><use href="#arr"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="foot-card">
+    <div class="foot-cta">
+      <h2>¿Cuánto vale <span class="serif">tu propiedad?</span></h2>
+      <p>Te hago una tasación real, con datos del barrio y de las operaciones, no con promedios.</p>
+      <div class="row">
+        <a class="btn white" href="https://wa.me/5491170615041?text=Hola%20Danila%2C%20vi%20el%20m2%20por%20barrio%20y%20quiero%20que%20me%20tasen%20mi%20propiedad" onclick="return gtag_report_conversion(this.href)"><svg><use href="#wa"/></svg>Pedí tu tasación por WhatsApp</a>
+        <a class="btn ghost" href="/guia-comprar/"><svg><use href="#arr"/></svg>Guía para comprar en CABA</a>
+      </div>
+    </div>
+    <div class="container" style="max-width:1440px">
+      <div class="foot">
+        <div>
+          <a href="/" class="logo"><svg viewBox="0 0 30 30"><path class="lm" d="M3 13 15 3l12 10v14H3V13Z"/><path class="ld" d="M11 27v-9h5.5a4.5 4.5 0 0 1 0 9" fill="none" stroke-width="2.2"/></svg><div>Danila Greppi<small>Real Estate · CABA</small></div></a>
+          <p class="about">Asesora inmobiliaria especializada en tasaciones reales y estrategias de venta en la Ciudad Autónoma de Buenos Aires.</p>
+          <div class="social">
+            <a href="https://wa.me/5491170615041" aria-label="WhatsApp" onclick="return gtag_report_conversion(this.href)"><svg><use href="#wa"/></svg></a>
+            <a href="https://www.instagram.com/danila.realestate/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#ig"/></svg></a>
+          </div>
+          <div class="mg"><span class="b"><img src="https://www.marcelagenta.com.ar/images/logo.png" alt="Marcela Genta" loading="lazy"></span>Intermediación inmobiliaria: Marcela Genta · Matrícula CUCICBA 3906</div>
+        </div>
+        <div class="links"><h5>Inicio</h5><a href="/#servicios">Cómo vendemos</a><a href="/#proceso">Proceso</a><a href="/#faq">Preguntas</a><a href="/#descargables">Descargables</a></div>
+        <div class="links"><h5>Recursos</h5><a href="/tasacion-inmobiliaria-caba">Tasación en CABA</a><a href="/blog/">Blog de Saavedra</a><a href="/blog/saavedra-primera-vivienda-sellos">Exención de Sellos</a><a href="/blog/saavedra-vender-en-sucesion">Vender en sucesión</a></div>
+        <div class="links"><h5>Contacto</h5><a href="https://wa.me/5491170615041" onclick="return gtag_report_conversion(this.href)">+54 9 11 7061-5041</a><a href="https://www.instagram.com/danila.realestate/" target="_blank" rel="noopener">@danila.realestate</a><a href="/privacidad">Privacidad</a></div>
+      </div>
+    </div>
+    <div class="wordmark" aria-hidden="true">Danila <span class="serif">Greppi</span></div>
+    <div class="foot-bot"><span>Danila Greppi · Martillera, Tasadora y Corredora Inmobiliaria · 2026</span><span>Intermediación: Marcela Genta · CUCICBA 3906</span></div>
+  </div>
+</footer>
+
+<a class="wa no-pdf" href="https://wa.me/5491170615041" aria-label="Escribime por WhatsApp" onclick="return gtag_report_conversion(this.href)"><svg><use href="#wa"/></svg></a>
+
+<a class="wa" href="https://wa.me/5491170615041" aria-label="Escribime por WhatsApp" onclick="return gtag_report_conversion(this.href)"><svg><use href="#wa"/></svg></a>
+
+<script>
+function gtag_report_conversion(url){
+  var cb=function(){if(typeof url!=='undefined'){window.location=url}};
+  if(typeof gtag==='function'){gtag('event','conversion',{'send_to':'AW-11191760775/MnhwCOj1od0bEIfv0tgp','event_callback':cb});setTimeout(cb,1200)}else{cb()}
+  return false;
+}
+
+/* Datos: deinmobiliarios, "El m² barrio por barrio" (pub. 10/12). USD/m², valor de publicación de lo reservado.
+   [nombre, nombre corto para el mapa, USD/m², columna, fila] */
+var CABA=2167;
+var D=[
+["Belgrano","Belgrano",2776,4,1],["Palermo","Palermo",2761,5,2],["Núñez","Núñez",2715,4,0],["Colegiales","Colegial.",2579,4,2],
+["Recoleta","Recoleta",2495,5,3],["Coghlan","Coghlan",2479,3,1],["Villa Urquiza","Urquiza",2430,2,2],["Saavedra","Saavedra",2336,3,0],
+["Villa Devoto","Devoto",2240,1,2],["Parque Chas","P. Chas",2225,3,3],["Villa Ortúzar","Ortúzar",2197,3,2],["Caballito","Caballito",2106,4,5],
+["Chacarita","Chacarita",2089,4,3],["Villa Crespo","Crespo",2026,4,4],["Villa Pueyrredón","Pueyrr.",2022,2,1],["Retiro","Retiro",2016,6,3],
+["Villa del Parque","V. Parque",1998,2,4],["Monte Castro","M. Castro",1931,1,3],["Agronomía","Agronom.",1923,2,3],["Almagro","Almagro",1912,5,4],
+["Villa Santa Rita","Sta. Rita",1876,2,5],["Villa Luro","Luro",1813,1,5],["Vélez Sarsfield","Vélez S.",1774,2,6],["Villa Gral. Mitre","Mitre",1756,1,4],
+["Versalles","Versalles",1744,0,4],["Parque Chacabuco","Chacabuco",1717,4,6],["Boedo","Boedo",1708,5,5],["Liniers","Liniers",1668,0,5],
+["San Telmo","S. Telmo",1644,7,6],["Flores","Flores",1619,3,6],["Villa Real","V. Real",1603,0,3],["San Cristóbal","S. Cristóbal",1582,5,6],
+["San Nicolás","S. Nicolás",1565,6,4],["Floresta","Floresta",1564,3,5],["La Paternal","Paternal",1535,3,4],["Mataderos","Mataderos",1514,1,6],
+["Monserrat","Monserrat",1489,7,5],["Balvanera","Balvanera",1475,6,5],["Barracas","Barracas",1438,6,7],["Parque Patricios","Patricios",1410,5,7],
+["Parque Avellaneda","Avellan.",1394,2,7],["Villa Riachuelo","Riachuelo",1390,3,7],["La Boca","La Boca",1301,7,7],["Constitución","Constit.",1125,6,6],
+["Nueva Pompeya","Pompeya",1027,4,7],["Villa Lugano","Lugano",1015,1,7]
+];
+var ND=[["Puerto Madero","P. Madero",7,4],["Villa Soldati","Soldati",2,8]];
+var $=function(id){return document.getElementById(id)};
+var fmt=function(n){return Math.round(n).toLocaleString('es-AR')};
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+var monto=100000,cur="Villa Urquiza",shown=0;
+function bucket(p){return p>=2400?4:p>=2000?3:p>=1600?2:1}
+function byName(n){for(var i=0;i<D.length;i++)if(D[i][0]===n)return D[i]}
+function m2txt(v){return v>=10?fmt(v):(Math.round(v*10)/10).toLocaleString('es-AR')}
+
+/* Selector (orden alfabético) */
+var sel=$('barrio');
+D.slice().sort(function(a,b){return a[0].localeCompare(b[0],'es')}).forEach(function(d){
+  var o=document.createElement('option');o.value=d[0];o.textContent=d[0];sel.appendChild(o)});
+sel.value=cur;
+
+/* Mapa real de CABA (SVG, trazado a partir de un mapa de barrios) */
+var MP=[["Núñez","M329 20.5L278.5 45.5L314.5 106L314 109L311.5 111.5L283.5 129.5L283.5 131L307 160L376.5 118L377.5 102.5L400 67.5L398 65.5L374.5 57.5Z",324.5,56.5,30.6],["Saavedra","M271.5 50L266.5 51.5L154.5 110.5L110.5 222L114 221L188 179.5L191.5 179L197.5 182.5L201 182L277 135.5L278 124.5L306 106Z",250.0,102.0,36.3],["Coghlan","M280.5 141.5L277 142.5L240.5 165.5L245 183L270.5 208.5L279 205L286.5 207.5L311 188L310 178.5Z",277.0,158.5,13.4],["Belgrano","M485 122L452 97L440 94L408.5 70.5L405.5 69.5L384.5 104L384 121L312 167.5L318 177L318.5 188.5L314.5 193L291.5 211L290.5 213L309.5 245L329 256L334 257.5L358 226.5L384.5 205.5L388.5 205.5L403 216L404.5 216L444.5 183L443.5 161.5L482.5 125.5Z",421.5,128.5,39.0],["Villa Urquiza","M236.5 169L233.5 169.5L202 189.5L197 189.5L194 187L191 186.5L113 228.5L117.5 234L208 317.5L210.5 317L303 249L303 247L284.5 214.5L280 211L273.5 214L269.5 214L241.5 187Z",223.0,214.5,32.4],["Colegiales","M386.5 213L365 228.5L340 260.5L339.5 263L349 281.5L364.5 280.5L424.5 309.5L445 287L428 269L429 264.5L439.5 249L439.5 247L389 213.5Z",414.0,283.0,19.5],["Palermo","M494.5 121.5L449.5 164L450.5 185L409 219L409 220.5L442.5 243L446.5 247L446 250.5L434.5 268.5L451 284.5L451.5 287.5L428.5 313L428 320.5L509.5 387L534.5 396.5L567.5 398L571.5 382L613.5 315.5L618 312.5L633.5 311.5L644 317L658.5 292L659.5 288L631.5 263L631 259.5L644 236.5L614 200L603.5 182L572.5 156.5L554.5 147.5L536.5 146.5L498 122.5Z",511.0,205.5,64.4],["Villa Pueyrredón","M107 232.5L82 297L82 299.5L134.5 371L136.5 371.5L202 322L202.5 320L192 310.5L190.5 310.5L188 306.5Z",118.0,279.0,27.0],["Parque Chas","M281 307.5L266 286L264.5 286L229 311L232 314.5L232 317.5L230 320L224.5 320.5L221.5 316.5L215 321L214.5 322.5L241.5 335L245 335.5L258 325.5L258 324.5L252.5 324L251 322.5L250.5 317.5L252.5 315L266 314L270.5 316.5L280 309.5Z",262.5,302.5,12.2],["Villa Ortúzar","M309 252.5L270.5 281.5L270 284L283.5 303.5L286 305.5L295 334L316.5 349.5L318.5 349.5L344.5 323L344 306.5L319.5 307L316 305L315.5 299.5L317.5 297L325.5 295L328.5 296.5L343.5 296.5L343 284.5L332.5 264.5Z",311.5,275.5,19.7],["Chacarita","M349.5 288L351 324.5L321.5 355.5L326 389L329 390L349.5 387.5L367 397.5L369 397.5L410.5 369.5L421.5 315.5L363.5 287Z",377.0,323.5,26.4],["Agronomía","M284 313.5L247.5 342L245.5 342.5L242 342L207.5 326.5L140 377L140 378.5L165.5 389.5L232 396.5L256.5 406.5L270.5 359.5L290.5 338Z",210.5,347.0,17.7],["La Paternal","M294.5 341L276 359.5L261.5 409L267 409L270.5 411L271.5 415L268 419L280.5 439L282 439L303 421.5L307 419.5L353 436L363.5 400.5L350 393L324 394L321.5 390L317 356.5L297 341.5Z",296.0,375.0,23.6],["Villa Crespo","M519 396L507 392.5L427 327.5L424.5 327L415.5 372.5L412.5 375.5L371 402.5L361 438.5L368.5 451L372.5 452L414 453.5L448.5 447.5L478.5 428L501 401.5L518.5 397.5Z",443.5,378.0,28.8],["Recoleta","M642 251.5L637 260L665.5 285.5L666 289L649 319.5L646 323L642 323L634.5 318.5L619 319.5L580 381L576 398L621.5 398.5L658 412L706 409.5L702.5 364.5L737.5 320.5L738 318.5Z",686.5,326.5,36.2],["Retiro","M814.5 332L766.5 302L762 300.5L709 366L713 408.5L796 404.5L781.5 370.5L794 352.5L815.5 350Z",768.5,338.0,28.7],["Villa Devoto","M79 306L78 306L11.5 476.5L16 482L64 525L66 525L144 465.5L143 462L118.5 427.5L118 424L159 393L155 390L134.5 381Z",90.0,392.0,42.0],["Villa del Parque","M126.5 425L126.5 427L176.5 494L203 471L263.5 451L274.5 443.5L262 422L264 414L252 412.5L234.5 403L165.5 396.5Z",180.0,464.5,20.3],["Villa Gral. Mitre","M350 441.5L309 426L306 426L267.5 456L253.5 461L252 463L258.5 472.5L262 471.5L268.5 474.5L269 478.5L265.5 483L292 522L294 522L345 494L341.5 482.5L338.5 481.5L336.5 479L336 473L337 470.5L333.5 462L333.5 458.5Z",310.5,450.0,21.8],["Villa Santa Rita","M243.5 465L206 478L181 498.5L196.5 515L199.5 511.5L201.5 511L205 513L205.5 517.5L203 521.5L236.5 555L240 554L285.5 528L279.5 518.5L275 520.5L261 520.5L253.5 517L253 510.5L255 508L263.5 507.5L269.5 510L273 510L273 508.5Z",235.0,489.5,20.7],["Caballito","M480 436.5L453.5 453.5L411 461L366 458L362 455.5L356.5 446L355 446L340 459.5L390 592L508 573.5L491 493L489 447.5Z",414.5,551.5,37.0],["Almagro","M503.5 408.5L484.5 429.5L484 431.5L495 444L498 495.5L510.5 545.5L580 533.5L580 498.5L573.5 484L572 460L583 404.5L521.5 403Z",533.5,435.5,32.9],["Balvanera","M589 405L578 461L579 483.5L586.5 498.5L586.5 533.5L636 522.5L684 522.5L679.5 417L656 418L621 405Z",614.5,436.5,31.5],["San Nicolás","M797 411.5L686 416L685 419L687.5 465.5L798.5 458L799.5 455.5Z",782.0,428.0,16.5],["Monserrat","M800.5 466.5L688 473.5L690.5 522L755 514.5L760 506L772 504L776 504.5L779 510L805.5 506.5Z",786.0,483.5,16.7],["Puerto Madero","M803 411L805.5 462L809.5 494.5L812.5 492L816 491.5L823 494L831 494.5L833 497L833 501.5L831 504L821 504L819 500L814.5 500.5L814 503L811 504.5L816 547.5L821 548.5L823 551L823 555L821 559.5L832.5 569.5L834.5 569.5L847 557.5L869.5 540L870 537.5L858.5 505L843.5 504.5L839.5 501.5L839.5 497.5L841.5 495L846.5 495L850 493L854 494L854 492L823.5 406.5Z",839.5,529.5,25.9],["Villa Real","M9.5 483L8 483L3.5 493.5L0 495.5L0 522L3 522.5L5 525L4.5 528.5L0 530.5L0 568.5L3 570L32 550L35.5 549.5L42 551L60 531L54.5 524.5Z",0.0,549.5,19.2],["Monte Castro","M182.5 510L150 471L148 470.5L75.5 526L73 530L69.5 530.5L46 556.5L46 558L66.5 575.5L68.5 575.5L88 555L90.5 554.5L92.5 555L112.5 572.5L141.5 543L154.5 539L182.5 512Z",145.0,507.0,26.9],["Floresta","M162.5 538.5L241 616.5L255.5 617L257.5 619.5L257.5 624L253 628L268 642.5L271 641.5L287 629.5L287 627L258.5 549.5L239.5 561L234.5 561L188 515.5L186 516Z",191.0,543.0,17.9],["Flores","M348 500.5L264.5 546L304 656.5L336 688.5L335 693L316 723L343 748L344.5 748L377.5 713.5L424.5 716L454 698L454 696.5L432 668L427 671L422.5 671L387 640.5L374.5 605.5L375 601.5L383 594.5Z",324.5,563.5,43.8],["Versalles","M0 578L0 581L4 584L5 617L72.5 607L76.5 607.5L92.5 614L99.5 613L97 609.5L41.5 561.5L38.5 555.5L33 554.5Z",32.0,575.5,16.4],["Vélez Sarsfield","M116 575.5L116.5 577.5L145 601.5L155.5 602L168 615L179 613.5L181 614L183 617L195 617L197 619.5L197 621.5L194.5 626.5L180.5 627L180.5 628L207.5 656.5L209 656.5L247 631L244.5 627L223.5 626.5L221.5 624L221.5 619.5L223.5 617L229 616.5L229.5 613L157 544L143.5 548.5Z",153.0,575.0,25.4],["Villa Luro","M72.5 580.5L72 583L107.5 613L115.5 623.5L115.5 625.5L113.5 628L101 629.5L103.5 649L140 680.5L142.5 680L158 668L161.5 666.5L163.5 667L177 678.5L202.5 661.5L199.5 656.5L171 626L166.5 626L164.5 624L162 616.5L153.5 607L142 607L91.5 561.5L90 561.5Z",135.5,626.0,20.6],["Liniers","M104.5 618L90.5 618.5L74.5 612.5L69.5 612.5L5.5 622L8.5 731.5L23.5 746L26.5 745.5L134.5 685.5L102 657.5L98.5 653L95.5 627.5L97.5 625L108.5 623.5Z",67.5,642.5,29.8],["Parque Avellaneda","M251 635L181 682.5L181 684L296.5 795L298 795L339.5 753.5L339 751.5L309.5 724L310 720L327.5 694L329 689.5L297 658.5L289 636L287 636L271.5 648L268 649.5L266 649L252.5 635Z",279.5,734.0,32.2],["Parque Chacabuco","M526 652.5L509.5 580L391 599L383 604L394.5 637.5L423.5 662.5L425.5 662.5L429.5 659L434 659L459.5 693.5L461.5 693.5L473.5 686.5L487 684.5L481 663L483.5 660Z",487.0,606.5,23.3],["Boedo","M580 541L512 552L533 651.5L590.5 643Z",552.0,624.5,24.5],["San Cristóbal","M684 529.5L636 529.5L587.5 540.5L592 589.5L685.5 574.5Z",639.0,543.5,14.5],["Constitución","M754.5 522L691 529L692.5 572L695.5 572.5L697 574.5L702.5 575L724.5 574.5L728 572.5L735 575L737 577.5L737 580.5L738 580.5L738 578L740 575.5L749 574L754 575L756 572L758.5 571.5L755.5 559L754 557Z",719.5,550.0,24.5],["San Telmo","M763.5 512L760 520L760 545.5L763 548L772 548.5L774 551L774 555.5L772 558L761.5 558L765 573.5L769.5 577L788 576L790.5 579L791 586L793 587L803 579L801 571.5L803 569L820 567L811 558.5L792.5 558.5L786 557L784 554.5L784 548.5L786 546L788 545.5L791.5 548L796 548.5L799.5 547.5L810 548L806 514.5L777.5 517.5L774 515.5L772.5 511Z",776.0,533.0,16.3],["Parque Patricios","M686.5 581L592.5 596L598 646L582 671.5L585.5 702.5L633.5 693L682.5 668.5L690 655Z",661.5,611.5,27.0],["La Boca","M841 572L833.5 576.5L825.5 571.5L807.5 573L809 577.5L808.5 581.5L793 593.5L808 712L834.5 702L850 687L847.5 673L832.5 663L830.5 660.5L830.5 657.5L834 652.5L856 651L858.5 642L872 634.5L875.5 622.5L875.5 620L865.5 595Z",834.5,602.0,26.2],["Barracas","M786 582L769.5 583.5L759.5 589.5L757.5 589L755.5 585L753.5 584.5L713 585L709.5 583L709 580L704.5 584.5L693.5 585L694.5 617L697.5 619.5L697 622.5L695 624L696.5 656.5L686.5 674L637.5 698L654 778.5L676.5 785L698.5 774.5L715.5 755L769 754L790.5 733.5L792.5 720.5L802 714.5L802.5 713Z",744.5,639.5,49.0],["Nueva Pompeya","M647.5 776.5L631.5 700L583.5 709.5L579.5 706.5L575.5 669.5L587.5 650L488.5 665.5L488.5 668.5L493 681.5L493 686L490.5 690L476 692.5L433 718.5L455.5 742.5L457 742.5L470 729.5L474 729.5L523 778.5L542 764.5L579 762L589 762.5L611.5 771L615.5 771L633 766L637 768.5L639.5 775Z",545.0,688.5,32.3],["Mataderos","M162 674L160 674L137 690.5L28.5 750L33 755.5L137.5 850.5L161 834L205 784L222.5 781L249 758L249 756.5Z",157.5,725.0,39.8],["Villa Soldati","M380.5 719.5L302 799.5L409 906.5L421 917L429.5 906.5L429 893L431.5 891L439 890L519 785.5L519 783.5L472.5 737L458 751L456 751.5L454 751L425.5 721.5Z",414.5,851.0,43.0],["Villa Lugano","M144 854L145.5 857L232 937.5L233.5 937.5L263 904.5L265 904L270 907L325.5 957.5L327 957.5L386.5 892.5L384 888.5L253.5 761.5L251.5 762L225 785.5L207.5 788.5L168 835.5Z",323.5,893.5,45.5],["Villa Riachuelo","M417 922.5L391.5 897.5L390 897.5L331 962.5L327.5 964.5L325 964L265 909L236 941.5L332 1033L337 1036.5L415 927Z",282.5,955.0,22.4]];
+var NS='http://www.w3.org/2000/svg',svg=$('svg'),gb=$('gb'),gl=$('gl'),wrap=$('mapwrap'),tipf=$('tipf'),pathEl={},lblEl={},mpo={},SHORT={},zoom=1;
+D.forEach(function(d){SHORT[d[0]]=d[1]});ND.forEach(function(d){SHORT[d[0]]=d[1]});
+function pick(n){cur=n;sel.value=n;update();if(zoom>1)centerSel()}
+MP.forEach(function(o){
+  var n=o[0],d=byName(n),p=document.createElementNS(NS,'path');
+  p.setAttribute('d',o[1]);p.dataset.n=n;mpo[n]=o;
+  if(d){p.setAttribute('class','br b'+bucket(d[2]));p.setAttribute('tabindex','0');p.setAttribute('role','button');p.setAttribute('aria-label',n);p.setAttribute('aria-pressed','false');
+    p.addEventListener('click',function(){pick(n)});
+    p.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(n)}})}
+  else{p.setAttribute('class','br nd');p.setAttribute('role','img');p.setAttribute('aria-label',n+': sin movimiento suficiente, sin dato')}
+  p.addEventListener('pointermove',function(e){if(e.pointerType!=='mouse')return;var r=svg.closest('.mapcard').getBoundingClientRect();tipf.textContent=d?n:n+' · sin dato';tipf.style.left=(e.clientX-r.left+12)+'px';tipf.style.top=(e.clientY-r.top-34)+'px';tipf.classList.add('on')});
+  p.addEventListener('pointerleave',function(){tipf.classList.remove('on')});
+  gb.appendChild(p);pathEl[n]=p;
+  var t=document.createElementNS(NS,'text');t.setAttribute('x',o[2]);t.setAttribute('text-anchor','middle');t.setAttribute('class','lb');gl.appendChild(t);lblEl[n]=t;
+});
+function layout(){
+  var sc=svg.getBoundingClientRect().width/960,fs=9.5/sc;
+  MP.forEach(function(o){var t=lblEl[o[0]],w=o[4]*2*1.25,full=o[0],sh=SHORT[o[0]]||o[0],txt=null;
+    if(full.length*.52*fs<=w)txt=full;else if(sh.length*.52*fs<=w)txt=sh;
+    if(txt){t.textContent=txt;t.setAttribute('font-size',fs);t.setAttribute('y',o[3]+fs*.35);t.style.display=''}else t.style.display='none'});
+}
+function centerSel(){var o=mpo[cur];if(!o)return;wrap.scrollLeft=o[2]/960*svg.clientWidth-wrap.clientWidth/2;wrap.scrollTop=o[3]/1048*svg.clientHeight-wrap.clientHeight/2}
+function setZoom(z){zoom=Math.max(1,Math.min(4,z));svg.style.width=(zoom*100)+'%';layout();if(zoom>1)centerSel();else{wrap.scrollLeft=0;wrap.scrollTop=0}}
+$('zp').addEventListener('click',function(){setZoom(zoom+.75)});
+$('zm').addEventListener('click',function(){setZoom(zoom-.75)});
+window.addEventListener('resize',layout);
+
+function bars(){
+  var list=[],seen={};
+  var asc=D.slice().sort(function(a,b){return b[2]-a[2]});
+  function add(n,p,cls,sub){var key=n;if(seen[key])return;seen[key]=1;list.push({n:n,p:p,cls:cls,sub:sub})}
+  var s=byName(cur);
+  add(s[0],s[2],'sel-r','tu barrio');
+  add('Promedio CABA',CABA,'avg','fuente');
+  document.getElementById('cmp').innerHTML='';
+  var out='',max=0;
+  var hi=asc.slice(0,3),lo=asc.slice(-3).reverse();
+  var rows=[];
+  rows.push({h:'Tu selección'});rows.push({n:s[0],p:s[2],cls:'sel-r'});rows.push({n:'Promedio CABA',p:CABA,cls:'avg',sub:'según la fuente'});
+  rows.push({h:'Los 3 barrios más caros'});hi.forEach(function(d){rows.push({n:d[0],p:d[2]})});
+  rows.push({h:'Los 3 más accesibles'});lo.forEach(function(d){rows.push({n:d[0],p:d[2]})});
+  rows.forEach(function(r){if(r.p)max=Math.max(max,monto/r.p)});
+  rows.forEach(function(r){
+    if(r.h){out+='<div class="sep">'+r.h+'</div>';return}
+    var m=monto/r.p;
+    out+='<div class="row '+(r.cls||'')+'"><div class="nm">'+r.n+'<small>USD '+fmt(r.p)+'/m²</small></div><div class="track"><div class="bar" style="width:'+Math.max(3,m/max*100)+'%"></div></div><div class="v">≈ '+m2txt(m)+' m²</div></div>'});
+  $('cmp').innerHTML=out;
+}
+
+function rank(){
+  var arr=D.slice().sort(function(a,b){return a[2]-b[2]});
+  var max=monto/arr[0][2],h='';
+  arr.forEach(function(d,i){var m=monto/d[2];
+    h+='<button type="button" class="rk" data-n="'+d[0]+'"'+(d[0]===cur?' aria-current="true"':'')+'><span class="n">'+(i+1)+'</span><span>'+d[0]+'</span><span class="p">USD '+fmt(d[2])+'</span><span class="m">≈ '+m2txt(m)+' m²</span><span class="t"><i style="width:'+(m/max*100)+'%"></i></span></button>'});
+  $('rklist').innerHTML=h;
+}
+$('rklist').addEventListener('click',function(e){var b=e.target.closest('.rk');if(!b)return;cur=b.dataset.n;sel.value=cur;update(true);window.scrollTo({top:$('monto').getBoundingClientRect().top+scrollY-90,behavior:reduce?'auto':'smooth'})});
+
+function countTo(el,to){
+  if(reduce){el.textContent=m2txt(to);shown=to;return}
+  var from=shown,t0=performance.now(),dur=450;
+  (function f(t){var k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3),v=from+(to-from)*e;el.textContent=m2txt(v);if(k<1)requestAnimationFrame(f);else shown=to})(t0);
+}
+
+function update(){
+  var d=byName(cur),m=monto/d[2];
+  for(var k in pathEl){var on=k===cur;pathEl[k].classList.toggle('sel',on);if(pathEl[k].hasAttribute('aria-pressed'))pathEl[k].setAttribute('aria-pressed',on?'true':'false');lblEl[k].classList.toggle('sel',on)}
+  gb.appendChild(pathEl[cur]);$('pill').textContent=cur+' · ≈ '+m2txt(monto/byName(cur)[2])+' m²';
+  countTo($('m2'),m);
+  var mt='USD '+fmt(monto),pt='USD '+fmt(d[2]);
+  $('frase').innerHTML='Con <b>'+mt+'</b>, a un valor promedio de <b>'+pt+'/m²</b> en <b>'+d[0]+'</b>, serían aproximadamente <b>'+m2txt(m)+' m²</b>.';
+  $('cuenta').textContent=fmt(monto)+' ÷ '+fmt(d[2])+' = '+(Math.round(m*100)/100).toLocaleString('es-AR')+' m²';
+  var ca=monto/CABA,df=m-ca,ab=Math.abs(df);
+  $('delta').textContent=ab<0.5?'Prácticamente igual al promedio de CABA':(df>0?'+ ':'− ')+m2txt(ab)+' m² '+(df>0?'más':'menos')+' que con el promedio de CABA (USD '+fmt(CABA)+'/m²)';
+  $('cmp-lead').textContent='Con '+mt+' comprarías, aproximadamente, estos metros en cada caso. Las barras comparan m², no precios.';
+  bars();rank();
+}
+
+/* Monto: campo, slider y botones */
+function setMonto(v,from){
+  v=Math.max(1000,Math.min(5000000,Math.round(v)||0));monto=v;
+  if(from!=='inp')$('monto').value=fmt(v);
+  if(from!=='sl')$('slider').value=Math.max(20000,Math.min(500000,v));
+  update();
+}
+$('monto').addEventListener('input',function(){var n=parseInt(this.value.replace(/\D/g,''),10)||0;this.value=n?fmt(n):'';if(n>=1000)setMonto(n,'inp')});
+$('monto').addEventListener('blur',function(){this.value=fmt(monto)});
+$('slider').addEventListener('input',function(){setMonto(+this.value,'sl')});
+document.querySelectorAll('.chip').forEach(function(b){b.addEventListener('click',function(){setMonto(+this.dataset.m)})});
+sel.addEventListener('change',function(){cur=this.value;update()});
+$('m2').textContent='';update();layout();
+</script>
+</body>
+</html>
