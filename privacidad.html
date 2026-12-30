@@ -1,38 +1,165 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="es-AR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Política de Privacidad | Danila Greppi</title>
-    <style>
-        body { font-family: sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 40px auto; padding: 0 20px; }
-        h1 { color: #1a1a1a; border-bottom: 2px solid #eee; padding-bottom: 10px; }
-        h2 { color: #2c3e50; margin-top: 30px; }
-        ul { padding-left: 20px; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad | Danila Greppi</title>
+<meta name="description" content="Qué datos recopila este sitio, para qué se usan y cómo ejercer tus derechos.">
+<link rel="canonical" href="https://danilarealestate.com.ar/privacidad">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+
+:root{--bg:#FFFCF7;--ink:#161415;--ink70:rgba(22,20,21,.68);--ink10:rgba(22,20,21,.09);--sage:#D4DDD5;--accent:#C8106A;--accent-d:#A50B57;--txt:#374151;
+--sans:"Stack Sans Headline","Inter Tight",Arial,sans-serif;--serif:"Instrument Serif",Georgia,serif;--ease:cubic-bezier(.22,.61,.36,1);--pad:40px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}
+.c{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+.serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,252,247,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--ink10)}
+.nav .c{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:500;line-height:1.1}
+.logo small{display:block;font-size:14px;color:var(--ink70);font-weight:400}
+.logo svg{width:30px;height:30px;fill:var(--accent)}
+.back{font-size:16px;color:var(--txt);border-bottom:1px solid currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;padding:0 26px;height:48px;line-height:1;font-weight:500;font-size:16px;align-self:flex-start;border:0;cursor:pointer;transition:transform .4s var(--ease),background .4s var(--ease),box-shadow .4s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--accent);color:#fff}.btn.pri:hover{background:var(--accent-d);box-shadow:0 12px 30px -10px rgba(200,16,106,.55)}
+.btn.alt{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink10)}
+.btn svg{width:18px;height:18px;flex:none}
+h1{font-weight:400;font-size:56px;line-height:1.05;letter-spacing:-.03em;margin:16px 0 12px}
+.sec{padding:56px 0}
+h2{font-weight:400;font-size:40px;line-height:1.15;letter-spacing:-.02em;margin-bottom:24px}
+footer{padding:32px 0 96px;color:var(--ink70);font-size:14px}
+.waf{position:fixed;right:20px;bottom:20px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.35);transition:transform .3s var(--ease)}
+.waf:hover{transform:scale(1.07)}.waf svg{width:32px;height:32px;fill:#fff}
+
+h1{font-weight:400;font-size:52px;line-height:1.06;letter-spacing:-.03em;margin:14px 0 12px}
+h2{font-weight:400;font-size:32px;line-height:1.15;letter-spacing:-.02em;margin-bottom:8px}
+.tag{display:inline-block;background:var(--sage);padding:4px 10px;font-size:14px;font-weight:500;text-transform:uppercase;letter-spacing:.02em}
+.lead{font-size:18px;color:var(--txt);max-width:620px}
+.hero{padding:40px 0 16px}
+.app{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:40px;align-items:start;padding:16px 0 56px}
+.app.ph{grid-template-columns:1fr;max-width:760px}.app.ph .stage{display:none}.stage{position:sticky;top:88px;background:linear-gradient(#e9efe9,#fff 62%);border:1px solid var(--ink10);border-radius:24px;padding:20px 20px 0;overflow:hidden}
+.stage svg{display:block;width:100%;height:auto;max-height:calc(100vh - 190px)}@media (max-width:900px){.stage svg{max-height:none}}
+.stage .hint{font-size:14px;color:var(--ink70);text-align:center;padding:8px 0 14px}
+.fl{cursor:pointer;transition:opacity .2s}
+.fl rect.b{fill:#fff;stroke:rgba(22,20,21,.18);stroke-width:1.5;transition:fill .25s}
+.fl:hover rect.b{fill:#f3e3ec}
+.fl.sel rect.b{fill:var(--accent);stroke:var(--accent-d)}
+.fl rect.w{fill:#b8c8bd;transition:fill .25s}.fl.sel rect.w{fill:#fff}
+.fl text{font:500 13px var(--sans);fill:#6b7280;pointer-events:none}.fl.sel text{fill:#fff}
+.fl{animation:up .5s var(--ease) both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.card{background:#fff;border:1px solid var(--ink10);border-radius:20px;padding:24px;margin-bottom:16px}
+.card h3{font-weight:500;font-size:20px;margin-bottom:4px}.card .sub{font-size:16px;color:var(--txt);margin-bottom:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.step{display:inline-flex;align-items:center;border:1px solid var(--ink10);border-radius:999px;overflow:hidden;background:#fff}
+.step button{width:48px;height:48px;border:0;background:#fff;font-size:24px;cursor:pointer;font-family:var(--sans)}
+.step button:hover{background:var(--sage)}.step output{min-width:56px;text-align:center;font-weight:500;font-size:20px}
+.chip{border:1px solid var(--ink10);background:#fff;border-radius:999px;padding:0 18px;height:44px;font:500 16px var(--sans);color:var(--ink);cursor:pointer;transition:all .2s}
+.chip:hover{border-color:var(--accent)}.chip[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.comp{display:grid;grid-template-columns:repeat(3,64px);grid-template-rows:repeat(3,52px);gap:8px;justify-content:start}
+.comp .chip{padding:0;height:52px;width:64px}.comp .mid{display:grid;place-items:center;font-size:14px;color:var(--ink70);text-align:center;line-height:1.1}
+.usd{display:flex;align-items:center;gap:10px;border:1px solid var(--ink10);border-radius:999px;padding:0 18px;height:48px;max-width:260px;background:#fff}
+.usd input{border:0;outline:0;font:500 18px var(--sans);width:100%;background:none;color:var(--ink)}
+.res{background:var(--ink);color:#fff;border-radius:24px;padding:28px}
+.res small{color:rgba(255,255,255,.7);font-size:16px}
+.big{font-size:72px;line-height:1;font-weight:500;letter-spacing:-.04em;margin:6px 0 4px}
+.big.pos{color:#8ee6b3}.big.neg{color:#ffb4c8}
+.meter{position:relative;height:14px;border-radius:999px;background:rgba(255,255,255,.14);margin:18px 0 8px}
+.meter i{position:absolute;top:0;bottom:0;border-radius:999px;transition:all .6s var(--ease)}
+.meter:after{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;width:2px;background:#fff}
+.mk{display:flex;justify-content:space-between;font-size:14px;color:rgba(255,255,255,.6)}
+.parts{margin:18px 0 0;display:grid;gap:8px}.parts div{display:flex;justify-content:space-between;gap:12px;font-size:16px;border-top:1px solid rgba(255,255,255,.14);padding-top:8px}
+.est{margin-top:16px;font-size:18px}
+.alerta{background:#fff3f8;border:1px solid #f3c5d9;border-radius:16px;padding:14px 16px;font-size:16px;color:var(--txt);margin-top:14px}
+.note{font-size:14px;color:var(--ink70);margin-top:14px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+footer{padding:32px 0 96px;color:var(--ink70);font-size:14px}
+.waf{position:fixed;right:20px;bottom:20px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.35)}
+.waf svg{width:32px;height:32px;fill:#fff}
+@media (max-width:900px){:root{--pad:16px}h1{font-size:38px}.app{grid-template-columns:1fr;gap:20px}.stage{position:relative;top:0}.big{font-size:56px}.stage{padding:14px 14px 0}}
+@media (prefers-reduced-motion:reduce){.fl{animation:none}.meter i{transition:none}}
+
+/* ddp-recursos + footer */
+.ddp-res{padding:24px 0 56px}.ddp-res h2{font-size:32px;margin-bottom:8px}.ddp-res .lead{margin-bottom:24px}
+.ddp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ddp-rc{background:#fff;border:1px solid var(--ink10);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px;transition:transform .3s var(--ease),border-color .3s}
+.ddp-rc:hover{transform:translateY(-3px);border-color:var(--accent)}
+.ddp-rc b{font-weight:500;font-size:20px;line-height:1.2}.ddp-rc span{color:var(--txt);font-size:16px}.ddp-rc em{font-style:normal;color:var(--accent);font-weight:500;margin-top:auto;padding-top:6px}
+.ddp-cta{background:var(--ink);color:#fff;border-radius:28px;padding:40px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;margin-bottom:56px}
+.ddp-cta h2{color:#fff;margin:0;max-width:640px;font-size:36px}.ddp-cta p{color:rgba(255,255,255,.75);margin-top:8px;font-size:16px}
+.ddp-cta .row{gap:12px}.btn.ddp-w{background:#fff;color:var(--ink)}
+.ddp-foot{background:var(--ink);color:rgba(255,255,255,.75);padding:48px 0 96px;font-size:16px}
+.ddp-fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.ddp-foot h5{color:#fff;font-weight:500;font-size:16px;margin-bottom:12px}.ddp-foot a{display:block;color:rgba(255,255,255,.75);padding:4px 0}.ddp-foot a:hover{color:#fff}
+.ddp-foot .ab{max-width:320px;margin-top:10px}.ddp-bot{border-top:1px solid rgba(255,255,255,.14);margin-top:32px;padding-top:20px;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media (max-width:900px){.ddp-grid{grid-template-columns:1fr}.ddp-fg{grid-template-columns:1fr 1fr}.ddp-cta{padding:28px}.ddp-cta h2{font-size:28px}}
+.pv{max-width:800px;margin-left:0;padding:24px var(--pad) 72px}.pv h2{font-size:26px;margin:36px 0 10px}.pv p,.pv li{color:var(--txt);font-size:16px;margin-bottom:10px}.pv ul{padding-left:22px;margin-bottom:10px}.pv a{color:var(--accent);border-bottom:1px solid currentColor}.pv .upd{color:var(--ink70);font-size:14px}</style>
 </head>
 <body>
-    <h1>Política de Privacidad</h1>
-    <p>Última actualización: Febrero 2026</p>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></symbol></svg>
+<header class="nav"><div class="c">
+  <a href="/" class="logo" aria-label="Danila Greppi, inicio"><svg viewBox="0 0 30 30" style="width:30px;height:30px;fill:var(--accent)"><path d="M3 13 15 3l12 10v14H3V13Z"/></svg><div>Danila Greppi<small>Real Estate · CABA</small></div></a>
+  <a class="back" href="/" style="font-size:16px;color:var(--txt);border-bottom:1px solid currentColor">Volver a la web</a>
+</div></header>
+<main><section class="hero"><div class="c pv">
+<span class="tag">Legales</span>
+<h1>Política de <span class="serif">privacidad</span></h1>
+<p class="upd">Última actualización: diciembre 2026</p>
+<p>Esta política explica qué datos recibo cuando usás este sitio (danilarealestate.com.ar), mi WhatsApp o mis cuentas de Instagram y TikTok, y qué hago con ellos. Responsable: <strong>Danila Greppi</strong>, martillera, tasadora y corredora inmobiliaria. Intermediación: Marcela Genta Propiedades, matrícula CUCICBA 3906.</p>
 
-    <p>Esta política de privacidad establece cómo <strong>Danila Greppi</strong> utiliza y protege la información que proporcionás al utilizar este sitio web o las extensiones de formulario de Google Ads.</p>
+<h2>1. Qué datos recopilo</h2>
+<p>Solo pido datos cuando hacen falta para ayudarte con una tasación, una venta o una consulta:</p>
+<ul>
+<li>Nombre y apellido.</li>
+<li>Datos de contacto: WhatsApp o email.</li>
+<li>Datos de tu propiedad: barrio, tipo, piso, orientación, metros y estado.</li>
+<li>Mensajes que me mandás por WhatsApp, formularios o mensajes directos de Instagram y TikTok.</li>
+</ul>
 
-    <h2>1. Información Recopilada</h2>
-    <p>Solicitamos información personal únicamente cuando es necesaria para brindarte un servicio de consultoría inmobiliaria o tasación estratégica. Los datos pueden incluir:</p>
-    <ul>
-        <li>Nombre y apellido.</li>
-        <li>Información de contacto (WhatsApp o Email).</li>
-        <li>Ubicación aproximada (Barrio) y tipo de propiedad.</li>
-    </ul>
+<h2>2. Para qué los uso</h2>
+<p>Para contactarte, hacer el diagnóstico y la tasación de tu propiedad, enviarte el análisis de mercado que pediste y acompañarte en la venta. No vendo ni cedo tus datos a terceros con fines comerciales.</p>
 
-    <h2>2. Uso de los Datos</h2>
-    <p>La información se utiliza exclusivamente para comunicarme con vos, realizar el diagnóstico de tu propiedad y enviarte el análisis de mercado solicitado. No se compartirá tu información con terceros para fines comerciales.</p>
+<h2>3. Herramientas de este sitio</h2>
+<ul>
+<li><strong>Tasador de piso y orientación:</strong> la cuenta se hace en tu navegador. Lo que elegís en la herramienta no se guarda en un servidor; solo se envía si tocás el botón para escribirme por WhatsApp, y entonces va en el mensaje que vos mandás.</li>
+<li><strong>Medición de clics en WhatsApp:</strong> registro desde qué página o red llegaste y qué botón tocaste, sin nombre ni teléfono, para saber qué contenido funciona. Se procesa con Make.</li>
+<li><strong>Publicidad en Meta:</strong> hago campañas en Instagram y Facebook (Meta Ads). Si llegás desde un anuncio, Meta puede medir tu interacción según sus propias políticas.</li>
+<li><strong>Etiqueta de medición de Google:</strong> el sitio incluye una etiqueta de conversiones de Google para medir los contactos. No uso Google Analytics.</li>
+<li><strong>Tipografías:</strong> el sitio carga tipografías de Google Fonts.</li>
+</ul>
 
-    <h2>3. Seguridad</h2>
-    <p>Me comprometo a asegurar que tu información esté protegida y se maneje de forma confidencial, cumpliendo con las normativas vigentes de protección de datos personales.</p>
+<h2>4. Instagram, TikTok y respuestas automáticas</h2>
+<p>Si comentás una palabra clave en una publicación mía (por ejemplo «PISO»), puedo responderte con un mensaje privado automático con la información que pediste. Ese mensaje se envía a través de Meta (Instagram). Solo lo recibís si vos comentás. Podés pedirme en cualquier momento que no te escriba más.</p>
 
-    <h2>4. Google Ads</h2>
-    <p>Este sitio utiliza herramientas de medición de Google Ads para optimizar mis campañas. Los datos enviados a través de los formularios de Google están sujetos a sus propias políticas de seguridad y son utilizados solo para el fin contactado.</p>
+<h2>5. Con quién comparto datos</h2>
+<p>Solo con los proveedores necesarios para operar: Meta (Instagram, Facebook y WhatsApp), Google, Make, GitHub y Netlify (alojamiento del sitio) y, si avanzás con una operación, la inmobiliaria que intermedia. No comparto tus datos con terceros para publicidad ajena.</p>
 
+<h2>6. Cuánto tiempo los conservo</h2>
+<p>Mientras dure tu consulta o la operación, y el tiempo que exija la ley. Si dejás de querer que te contacte, borro tus datos de mis registros cuando me lo pidas, salvo los que deba conservar por ley.</p>
+
+<h2>7. Seguridad</h2>
+<p>Trato tus datos de forma confidencial y uso servicios con acceso protegido. Ningún sistema es infalible, pero tomo las medidas razonables para cuidar tu información.</p>
+
+<h2>8. Tus derechos</h2>
+<p>Podés acceder, rectificar, actualizar o pedir la supresión de tus datos escribiéndome por <a href="https://wa.me/5491170615041">WhatsApp</a>. La Ley 25.326 de Protección de Datos Personales te da derecho a acceder a tus datos sin costo, en intervalos no menores a seis meses, y a pedir su rectificación o supresión. La Agencia de Acceso a la Información Pública (AAIP) es el órgano de control y atiende denuncias y reclamos.</p>
+
+<h2>9. Cambios</h2>
+<p>Si actualizo esta política, cambio la fecha de arriba. Para dudas, escribime por <a href="https://wa.me/5491170615041">WhatsApp</a>.</p>
+</div></section></main>
+<footer class="ddp-foot"><div class="c">
+  <div class="ddp-fg">
+    <div><a href="/" class="logo" style="color:#fff"><svg viewBox="0 0 30 30" style="width:30px;height:30px;fill:var(--accent)"><path d="M3 13 15 3l12 10v14H3V13Z"/></svg><div>Danila Greppi<small style="color:rgba(255,255,255,.7)">Real Estate · CABA</small></div></a><p class="ab">Asesora inmobiliaria especializada en tasaciones reales y estrategias de venta en CABA.</p></div>
+    <div><h5>Inicio</h5><a href="/#servicios">Cómo vendemos</a><a href="/#proceso">Proceso</a><a href="/#faq">Preguntas</a><a href="/#descargables">Descargables</a></div>
+    <div><h5>Recursos</h5><a href="/tasacion-inmobiliaria-caba">Tasación en CABA</a><a href="/tasador-piso">Tasador de piso y orientación</a><a href="/blog/">Blog de Saavedra</a><a href="/blog/semaforo-de-tu-aviso/">Semáforo de tu aviso</a><a href="/guia-comprar/">Guía para comprar</a><a href="/blog/cuantos-m2-podes-comprar/">m² por barrio</a></div>
+    <div><h5>Contacto</h5><a href="https://wa.me/5491170615041" data-wa="footer">+54 9 11 7061-5041</a><a href="https://www.instagram.com/danila.realestate/" target="_blank" rel="noopener">@danila.realestate</a><a href="/privacidad.html">Privacidad</a></div>
+  </div>
+  <div class="ddp-bot"><span>Danila Greppi · Martillera, Tasadora y Corredora Inmobiliaria · 2026</span><span>Intermediación: Marcela Genta · CUCICBA 3906. Porcentajes orientativos; no constituyen una tasación.</span></div>
+</div></footer>
+<a class="waf" href="https://wa.me/5491170615041" data-wa="flotante" aria-label="Consultar por WhatsApp"><svg><use href="#wa"/></svg></a>
 </body>
 </html>
