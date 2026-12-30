@@ -235,7 +235,7 @@ footer{padding:32px 0 96px;color:var(--ink70);font-size:14px}
     var al=$("alerta");
     if(ult){var q=Object.keys(ARR).filter(function(k){return ARR[k]&&k!=="nada"});
       al.hidden=false;al.textContent="Último piso: se toma 10 % menos. Suele pasar cuando arriba hay pileta, baulera o azotea, porque pueden generar filtraciones."+(q.length?" Marcaste: "+q.join(", ")+". Pedí que revisen la impermeabilización y el estado de la losa.":"")}
-    else if(P===0){al.hidden=false;al.textContent="Planta baja: si tenés patio propio, aparte suma valor. Contame la superficie y lo vemos."}
+    else if(P===0){al.hidden=false;al.textContent="Planta baja: si tenés patio propio, aparte suma valor. Y si es apto profesional o uso comercial, a veces no se aplica esta baja e incluso es más buscado. Contame qué uso tiene y lo vemos."}
     else al.hidden=true;
     var msg="Hola Dani, usé el tasador del piso. Mi depto está en el "+lab(P)+" de un edificio de "+N+" pisos"+(O?", con el living al "+on:"")+". La referencia me dio "+fmt(tot)+" contra un 4° o 5° piso. Quiero que lo veamos."+"";
     $("cta").href="https://wa.me/5491170615041?text="+encodeURIComponent(msg);

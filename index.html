@@ -361,15 +361,7 @@
        ESTILOS BASE
   ========================== -->
   
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-11191760775"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
 
-gtag('config', 'AW-11191760775');
-</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
@@ -2067,15 +2059,8 @@ body.lock{overflow:hidden}
 <a class="wa" id="waFloat" href="https://wa.me/5491170615041" aria-label="Escribime por WhatsApp" onclick="return gtag_report_conversion(this.href)"><svg><use href="#wa"/></svg></a>
 
 <script>
-/* ===== Conversión Google Ads (original) ===== */
-function gtag_report_conversion(url){
-  var callback=function(){ if(typeof(url)!='undefined'){ window.location=url; } };
-  if(typeof gtag==='function'){
-    gtag('event','conversion',{'send_to':'AW-11191760775/MnhwCOj1od0bEIfv0tgp','event_callback':callback});
-    setTimeout(callback,1200);
-  } else { callback(); }
-  return false;
-}
+
+function gtag_report_conversion(url){if(url){window.location=url}return false}
 /* ===== UI ===== */
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const nav=document.getElementById('nav'),wa=document.getElementById('waFloat');
