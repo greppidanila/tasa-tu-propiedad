@@ -87,6 +87,21 @@ footer{padding:32px 0 96px;color:var(--ink70);font-size:14px}
 .waf svg{width:32px;height:32px;fill:#fff}
 @media (max-width:900px){:root{--pad:16px}h1{font-size:38px}.app{grid-template-columns:1fr;gap:20px}.stage{position:relative;top:0}.big{font-size:56px}.stage{padding:14px 14px 0}}
 @media (prefers-reduced-motion:reduce){.fl{animation:none}.meter i{transition:none}}
+
+/* ddp-recursos + footer */
+.ddp-res{padding:24px 0 56px}.ddp-res h2{font-size:32px;margin-bottom:8px}.ddp-res .lead{margin-bottom:24px}
+.ddp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ddp-rc{background:#fff;border:1px solid var(--ink10);border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:8px;transition:transform .3s var(--ease),border-color .3s}
+.ddp-rc:hover{transform:translateY(-3px);border-color:var(--accent)}
+.ddp-rc b{font-weight:500;font-size:20px;line-height:1.2}.ddp-rc span{color:var(--txt);font-size:16px}.ddp-rc em{font-style:normal;color:var(--accent);font-weight:500;margin-top:auto;padding-top:6px}
+.ddp-cta{background:var(--ink);color:#fff;border-radius:28px;padding:40px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;margin-bottom:56px}
+.ddp-cta h2{color:#fff;margin:0;max-width:640px;font-size:36px}.ddp-cta p{color:rgba(255,255,255,.75);margin-top:8px;font-size:16px}
+.ddp-cta .row{gap:12px}.btn.ddp-w{background:#fff;color:var(--ink)}
+.ddp-foot{background:var(--ink);color:rgba(255,255,255,.75);padding:48px 0 96px;font-size:16px}
+.ddp-fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+.ddp-foot h5{color:#fff;font-weight:500;font-size:16px;margin-bottom:12px}.ddp-foot a{display:block;color:rgba(255,255,255,.75);padding:4px 0}.ddp-foot a:hover{color:#fff}
+.ddp-foot .ab{max-width:320px;margin-top:10px}.ddp-bot{border-top:1px solid rgba(255,255,255,.14);margin-top:32px;padding-top:20px;font-size:14px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media (max-width:900px){.ddp-grid{grid-template-columns:1fr}.ddp-fg{grid-template-columns:1fr 1fr}.ddp-cta{padding:28px}.ddp-cta h2{font-size:28px}}
 </style>
 </head>
 <body>
@@ -135,8 +150,30 @@ footer{padding:32px 0 96px;color:var(--ink70);font-size:14px}
     </div>
   </div>
 </div></section>
+<section class="ddp-res"><div class="c">
+  <div class="ddp-cta"><div><h2>Esto es una referencia. <span class="serif">Tu tasación real</span> se hace con tu depto.</h2><p>Tasación gratis, con comparables reales de tu zona y sin compromiso.</p></div>
+    <div class="row"><a class="btn pri" href="/tasacion-inmobiliaria-caba" data-wa="cta-tasacion">Quiero mi tasación</a><a class="btn ddp-w" href="https://wa.me/5491170615041?text=Hola%20Dani%2C%20quiero%20que%20tasemos%20mi%20propiedad." data-wa="cta-wa">Escribime por WhatsApp</a></div></div>
+  <h2>Recursos <span class="serif">recomendados</span></h2>
+  <p class="lead">Todo lo que conviene mirar antes de ponerle precio a tu propiedad.</p>
+  <div class="ddp-grid">
+    <a class="ddp-rc" href="/tasacion-inmobiliaria-caba"><b>Cómo se tasa en CABA</b><span>Qué mira un tasador y por qué el portal no es el precio de cierre.</span><em>Leer →</em></a>
+    <a class="ddp-rc" href="/blog/semaforo-de-tu-aviso/"><b>Semáforo de tu aviso</b><span>Fijate si tu publicación está lista para vender o espantando compradores.</span><em>Probar →</em></a>
+    <a class="ddp-rc" href="/blog/cuantos-m2-podes-comprar/"><b>m² por barrio</b><span>Cuántos metros se compran con tu presupuesto en cada zona de CABA.</span><em>Ver mapa →</em></a>
+    <a class="ddp-rc" href="/blog/saavedra-vender-ph"><b>Vender un PH</b><span>Qué cambia al tasar y vender un PH respecto de un depto en edificio.</span><em>Leer →</em></a>
+    <a class="ddp-rc" href="/blog/saavedra-precio"><b>Precio en Saavedra</b><span>Cómo se mueve el valor en el barrio y qué lo explica.</span><em>Leer →</em></a>
+    <a class="ddp-rc" href="/blog/saavedra-venta-rapida"><b>Venta rápida</b><span>Qué hacer para vender en menos tiempo sin regalar el precio.</span><em>Leer →</em></a>
+  </div>
+</div></section>
 </main>
-<footer><div class="c">Danila Greppi · Martillera pública y corredora inmobiliaria · CUCICBA 3906 · Comercializa Marcela Genta Propiedades. Porcentajes orientativos en igualdad de condiciones; no constituyen una tasación.</div></footer>
+<footer class="ddp-foot"><div class="c">
+  <div class="ddp-fg">
+    <div><a href="/" class="logo" style="color:#fff"><svg viewBox="0 0 30 30" style="width:30px;height:30px;fill:var(--accent)"><path d="M3 13 15 3l12 10v14H3V13Z"/></svg><div>Danila Greppi<small style="color:rgba(255,255,255,.7)">Real Estate · CABA</small></div></a><p class="ab">Asesora inmobiliaria especializada en tasaciones reales y estrategias de venta en CABA.</p></div>
+    <div><h5>Inicio</h5><a href="/#servicios">Cómo vendemos</a><a href="/#proceso">Proceso</a><a href="/#faq">Preguntas</a><a href="/#descargables">Descargables</a></div>
+    <div><h5>Recursos</h5><a href="/tasacion-inmobiliaria-caba">Tasación en CABA</a><a href="/tasador-piso">Tasador de piso y orientación</a><a href="/blog/">Blog de Saavedra</a><a href="/blog/semaforo-de-tu-aviso/">Semáforo de tu aviso</a><a href="/guia-comprar/">Guía para comprar</a><a href="/blog/cuantos-m2-podes-comprar/">m² por barrio</a></div>
+    <div><h5>Contacto</h5><a href="https://wa.me/5491170615041" data-wa="footer">+54 9 11 7061-5041</a><a href="https://www.instagram.com/danila.realestate/" target="_blank" rel="noopener">@danila.realestate</a><a href="/privacidad.html">Privacidad</a></div>
+  </div>
+  <div class="ddp-bot"><span>Danila Greppi · Martillera, Tasadora y Corredora Inmobiliaria · 2026</span><span>Intermediación: Marcela Genta · CUCICBA 3906. Porcentajes orientativos; no constituyen una tasación.</span></div>
+</div></footer>
 <a class="waf" href="https://wa.me/5491170615041" data-wa="flotante" aria-label="Consultar por WhatsApp"><svg><use href="#wa"/></svg></a>
 <script>
 (function(){
