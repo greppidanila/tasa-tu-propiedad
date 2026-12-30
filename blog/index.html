@@ -214,15 +214,7 @@
       animation: float 4s ease-in-out infinite;
     }
   </style>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-11191760775"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
 
-gtag('config', 'AW-11191760775');
-</script>
 </head>
 <body class="text-slate-900 overflow-x-hidden">
 <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-lg border-b border-slate-100 py-3 md:py-4">
@@ -346,18 +338,7 @@ gtag('config', 'AW-11191760775');
         </p>
     </footer>
 <script>
-function gtag_report_conversion(url) {
-  var callback = function () {
-    if (typeof(url) != 'undefined') {
-      window.location = url;
-    }
-  };
-  gtag('event', 'conversion', {
-      'send_to': 'AW-11191760775/MnhwCOj1od0bEIfv0tgp',
-      'event_callback': callback
-  });
-  return false;
-}
+function gtag_report_conversion(url){if(url){window.location=url}return false}
 </script>
     <script>(function(){var b=document.querySelectorAll(".filter-btn"),c=document.querySelectorAll(".blog-card");b.forEach(function(x){x.addEventListener("click",function(){var t=x.getAttribute("data-cat");b.forEach(function(y){y.classList.remove("bg-slate-900","text-white");y.classList.add("bg-white","text-slate-600","border","border-slate-200");});x.classList.add("bg-slate-900","text-white");x.classList.remove("bg-white","text-slate-600","border","border-slate-200");c.forEach(function(k){k.style.display=(t==="all"||k.getAttribute("data-cat")===t)?"":"none";});});});})();</script>
 </body>
